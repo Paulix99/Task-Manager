@@ -1,0 +1,5 @@
+{
+  "name": "AI Time Manager",
+  "description": "An intelligent time management application that uses Gemini to help you break down complex tasks and prioritize your workload for maximum productivity.",
+  "requestFramePermissions": []
+}
